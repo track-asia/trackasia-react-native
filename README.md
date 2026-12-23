@@ -7,14 +7,12 @@
 [![Actions](https://img.shields.io/github/actions/workflow/status/track-asia/trackasia-react-native/release.yml?label=Actions&branch=main)](https://github.com/track-asia/trackasia-react-native/actions/workflows/release.yml?query=branch:main)
 
 _React Native library for creating maps
-with [TrackAsia Native for Android & iOS](https://github.com/track-asia/trackasia-gl-native)._
+with [TrackAsia Native for Android & iOS](https://github.com/track-asia/trackasia-native)._
 
 > [!IMPORTANT]
-> Support for the new architecture with v10 is only through the interoperability layer. There are still quite a few
-> [issues](https://github.com/track-asia/trackasia-react-native/issues?q=is%3Aissue%20state%3Aopen%20type%3ABug%20label%3A%22Architecture%3A%20New%22),
-> when used with the new architecture. Switch to the v11 alpha releases on the
-> [`alpha`](https://github.com/track-asia/trackasia-react-native/tree/alpha) branch for better support of the new
-> architecture.
+> Support for the React Native New Architecture is currently experimental and only available through the
+> interoperability layer. If you run into issues, please report them in the
+> [issue tracker](https://github.com/track-asia/trackasia-react-native/issues).
 
 This project originated as a fork of [rnmapbox](https://github.com/rnmapbox/maps), a community-maintained
 React Native library for building maps with the Mapbox iOS and Android mobile SDKs. The original library
@@ -56,4 +54,5 @@ set up your local development environment.
 
 ## Community
 
-Join the [`#trackasia-react-native`](https://osmus.slack.com/archives/C065DB4T2UB) or [`#trackasia`](https://osmus.slack.com/archives/C01G3D28DAB) [on the Open Street Map Slack](https://slack.openstreetmap.us/).
+- **Bug reports & feature requests**: use the [issue tracker](https://github.com/track-asia/trackasia-react-native/issues) of this repository.
+- **Documentation**: [docs.track-asia.com](https://docs.track-asia.com/) · **Website**: [track-asia.com](https://track-asia.com)
